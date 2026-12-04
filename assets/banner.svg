@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Risheendra. A sieve strip from 2 to the billionth prime, 22,801,763,489, found in 31 ms.">
+<style>
+.bg{fill:#f6f8fa;stroke:#d0d7de}
+.ink{fill:#1f2328}
+.mute{fill:#59636e}
+.faint{fill:none;stroke:#c8d1da}
+.cross{stroke:#c8d1da}
+.p{fill:#c2410c}
+.acc{fill:#c2410c}
+.pill{fill:#c2410c}
+.pilltx{fill:#ffffff}
+.rule{stroke:#d0d7de}
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117;stroke:#30363d}
+.ink{fill:#e6edf3}
+.mute{fill:#9198a1}
+.faint{stroke:#30363d}
+.cross{stroke:#30363d}
+.p{fill:#fb923c}
+.acc{fill:#fb923c}
+.pill{fill:#fb923c}
+.pilltx{fill:#0d1117}
+.rule{stroke:#30363d}
+}
+</style>
+<rect class="bg" x="0.5" y="0.5" width="1199" height="309" rx="14" stroke-width="1"/>
+<text class="sans ink" x="46" y="92" font-size="52" font-weight="700" letter-spacing="-1">Risheendra</text>
+<text class="sans mute" x="48" y="128" font-size="19">systems, GPUs, agents, products. Built fast, then measured.</text>
+<text class="mono mute" x="48" y="184" font-size="16">$ ./prime_ultra_omp 1000000000</text>
+<rect class="p" x="48" y="206" width="14" height="14" rx="2"/>
+<rect class="p" x="65" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="82.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="85" y1="217" x2="93" y2="209" stroke-width="1.2"/>
+<rect class="p" x="99" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="116.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="119" y1="217" x2="127" y2="209" stroke-width="1.2"/>
+<rect class="p" x="133" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="150.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="153" y1="217" x2="161" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="167.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="170" y1="217" x2="178" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="184.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="187" y1="217" x2="195" y2="209" stroke-width="1.2"/>
+<rect class="p" x="201" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="218.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="221" y1="217" x2="229" y2="209" stroke-width="1.2"/>
+<rect class="p" x="235" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="252.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="255" y1="217" x2="263" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="269.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="272" y1="217" x2="280" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="286.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="289" y1="217" x2="297" y2="209" stroke-width="1.2"/>
+<rect class="p" x="303" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="320.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="323" y1="217" x2="331" y2="209" stroke-width="1.2"/>
+<rect class="p" x="337" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="354.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="357" y1="217" x2="365" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="371.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="374" y1="217" x2="382" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="388.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="391" y1="217" x2="399" y2="209" stroke-width="1.2"/>
+<rect class="p" x="405" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="422.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="425" y1="217" x2="433" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="439.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="442" y1="217" x2="450" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="456.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="459" y1="217" x2="467" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="473.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="476" y1="217" x2="484" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="490.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="493" y1="217" x2="501" y2="209" stroke-width="1.2"/>
+<rect class="p" x="507" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="524.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="527" y1="217" x2="535" y2="209" stroke-width="1.2"/>
+<rect class="p" x="541" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="558.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="561" y1="217" x2="569" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="575.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="578" y1="217" x2="586" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="592.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="595" y1="217" x2="603" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="609.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="612" y1="217" x2="620" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="626.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="629" y1="217" x2="637" y2="209" stroke-width="1.2"/>
+<rect class="p" x="643" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="660.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="663" y1="217" x2="671" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="677.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="680" y1="217" x2="688" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="694.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="697" y1="217" x2="705" y2="209" stroke-width="1.2"/>
+<rect class="p" x="711" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="728.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="731" y1="217" x2="739" y2="209" stroke-width="1.2"/>
+<rect class="p" x="745" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="762.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="765" y1="217" x2="773" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="779.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="782" y1="217" x2="790" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="796.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="799" y1="217" x2="807" y2="209" stroke-width="1.2"/>
+<rect class="p" x="813" y="206" width="14" height="14" rx="2"/>
+<rect class="faint" x="830.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="833" y1="217" x2="841" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="847.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="850" y1="217" x2="858" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="864.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="867" y1="217" x2="875" y2="209" stroke-width="1.2"/>
+<rect class="faint" x="881.5" y="206.5" width="13" height="13" rx="2" stroke-width="1"/>
+<line class="cross" x1="884" y1="217" x2="892" y2="209" stroke-width="1.2"/>
+<text class="mono mute" x="55.0" y="242" font-size="13" text-anchor="middle">2</text>
+<text class="mono mute" x="72.0" y="242" font-size="13" text-anchor="middle">3</text>
+<text class="mono mute" x="106.0" y="242" font-size="13" text-anchor="middle">5</text>
+<text class="mono mute" x="140.0" y="242" font-size="13" text-anchor="middle">7</text>
+<text class="mono mute" x="208.0" y="242" font-size="13" text-anchor="middle">11</text>
+<circle class="acc" cx="908" cy="213.0" r="2.2" opacity="0.6"/>
+<circle class="acc" cx="920" cy="213.0" r="2.2" opacity="0.6"/>
+<circle class="acc" cx="932" cy="213.0" r="2.2" opacity="0.6"/>
+<rect class="pill" x="950" y="192" width="202" height="42" rx="8"/>
+<text class="mono pilltx" x="1051.0" y="219" font-size="19" font-weight="700" text-anchor="middle">22,801,763,489</text>
+<text class="mono mute" x="1152" y="258" font-size="16" text-anchor="end">p(10⁹) in 31 ms, exact to 10¹²</text>
+<line class="rule" x1="48" y1="272" x2="1152" y2="272" stroke-width="1"/>
+<text class="mono mute" x="48" y="294" font-size="15">x86-64 asm · AVX-512 · sched_ext · CUDA · io_uring · Rust · Tauri · Algorand</text>
+</svg>
